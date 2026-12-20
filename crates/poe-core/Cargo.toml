@@ -1,0 +1,10 @@
+[package]
+name = "poe-core"
+description = "Lógica sin dependencias de plataforma: parser de objetos, cliente del trade, rate limit."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+# Fase 1: el parser no tiene ninguna dependencia externa.
+[dependencies]

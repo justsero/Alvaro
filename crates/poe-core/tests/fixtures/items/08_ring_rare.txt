@@ -1,0 +1,22 @@
+Item Class: Rings
+Rarity: Rare
+Woe Knuckle
+Prismatic Ring
+--------
+Requires: Level 60
+--------
+Item Level: 82
+--------
+{ Implicit Modifier — Elemental, Fire, Cold, Lightning, Resistance }
++9(7-10)% to all Elemental Resistances (implicit)
+--------
+{ Prefix Modifier "Vigorous" (Tier: 4) — Life }
++64(60-69) to maximum Life
+{ Prefix Modifier "Blasting" (Tier: 3) — Damage, Elemental, Fire, Attack }
+Adds 9(8-11) to 17(16-19) Fire damage to Attacks
+{ Suffix Modifier "of the Volcano" (Tier: 2) — Elemental, Fire, Resistance }
++38(36-40)% to Fire Resistance
+{ Suffix Modifier "of the Lizard" (Tier: 1) — Elemental, Lightning, Resistance }
++42(41-45)% to Lightning Resistance
+{ Suffix Modifier "of Plunder" (Tier: 2) — Drop }
++14(12-15)% increased Rarity of Items found

@@ -1,0 +1,7 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Breach Splinter
+--------
+Stack Size: 84/100
+--------
+Combine 100 Splinters to create a Breachstone.

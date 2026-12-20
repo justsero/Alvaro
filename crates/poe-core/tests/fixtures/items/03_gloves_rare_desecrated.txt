@@ -1,0 +1,21 @@
+Item Class: Gloves
+Rarity: Rare
+Havoc Grip
+Vaal Gloves
+--------
+Evasion Rating: 286 (augmented)
+--------
+Requires: Level 70, 98 Dex
+--------
+Item Level: 80
+--------
+{ Prefix Modifier "Athlete's" (Tier: 2) — Life }
++79(70-84) to maximum Life
+{ Desecrated Prefix Modifier "Kurgal's" (Tier: 1) — Attack, Speed }
++12(10-13)% increased Attack Speed (desecrated)
+{ Suffix Modifier "of the Lightning" (Tier: 3) — Elemental, Lightning, Resistance }
++33(31-35)% to Lightning Resistance
+{ Suffix Modifier "of Skill" (Tier: 4) — Attack, Speed }
++8(7-8)% increased Attack Speed
+{ Suffix Modifier "of the Fox" (Tier: 3) — Attribute }
++25(21-25) to Dexterity

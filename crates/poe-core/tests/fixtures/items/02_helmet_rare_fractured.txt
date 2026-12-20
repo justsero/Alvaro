@@ -1,0 +1,23 @@
+Item Class: Helmets
+Rarity: Rare
+Grim Crest
+Divine Crown
+--------
+Quality: +20% (augmented)
+Armour: 512 (augmented)
+Energy Shield: 168 (augmented)
+--------
+Requires: Level 75, 64 Str, 64 Int
+--------
+Sockets: S 
+--------
+Item Level: 81
+--------
+{ Fractured Prefix Modifier "Prime" (Tier: 1) — Life }
++109(100-109) to maximum Life (fractured)
+{ Prefix Modifier "Rhoa's" (Tier: 3) — Defences }
++38(33-38)% increased Armour and Energy Shield
+{ Suffix Modifier "of the Salamander" (Tier: 4) — Elemental, Fire, Resistance }
++30(26-30)% to Fire Resistance
+{ Suffix Modifier "of Vaal" (Tier: 1) — Chaos, Resistance }
++23(21-25)% to Chaos Resistance

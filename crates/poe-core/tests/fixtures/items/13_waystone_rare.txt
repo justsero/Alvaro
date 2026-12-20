@@ -1,0 +1,27 @@
+Item Class: Waystones
+Rarity: Rare
+Grim Passage
+Waystone (Tier 15)
+--------
+Waystone Tier: 15
+Revives Available: 0
+Monster Pack Size: +26% (augmented)
+Magic Monsters: +41% (augmented)
+Rare Monsters: +32% (augmented)
+Item Rarity: +64% (augmented)
+Waystone Drop Chance: +190% (augmented)
+--------
+Item Level: 79
+--------
+{ Prefix Modifier "Hunter's" (Tier: 1) }
++41(35-45)% increased number of Monster Packs
+{ Prefix Modifier "Antagonist's" (Tier: 1) }
++32(25-35)% increased number of Rare Monsters
+{ Suffix Modifier "of Exposure" (Tier: 1) }
+Players have -20% to all maximum Resistances
+{ Suffix Modifier "of Frenzy" (Tier: 1) }
+Monsters have 22(20-25)% increased Attack Speed
+--------
+Can be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.
+--------
+Corrupted

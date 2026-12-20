@@ -1,0 +1,11 @@
+Item Class: Helmets
+Rarity: Rare
+Kamasan Tiara
+--------
+Energy Shield: 73
+--------
+Requires: Level 54, 87 Int
+--------
+Item Level: 68
+--------
+Unidentified

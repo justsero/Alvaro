@@ -1,0 +1,17 @@
+Item Class: Tablet
+Rarity: Magic
+Breach Precursor Tablet of the Rift
+--------
+Uses Remaining: 10
+--------
+Item Level: 81
+--------
+{ Implicit Modifier }
+Adds Irradiated to a Map (implicit)
+{ Implicit Modifier }
+10 uses remaining (implicit)
+--------
+{ Suffix Modifier "of the Rift" (Tier: 1) }
+Breaches in your Maps contain 3 additional Clasped Hands
+--------
+Can be used in a completed Tower to influence the surrounding Maps.

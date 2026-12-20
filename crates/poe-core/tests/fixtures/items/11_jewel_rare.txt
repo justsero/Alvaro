@@ -1,0 +1,19 @@
+Item Class: Jewels
+Rarity: Rare
+Dusk Spark
+Sapphire
+--------
+Requires: Level 52
+--------
+Item Level: 81
+--------
+{ Prefix Modifier "Hasty" (Tier: 1) — Speed }
++4(2-4)% increased Skill Speed
+{ Prefix Modifier "Vital" (Tier: 1) — Life }
++3(2-3)% increased maximum Life
+{ Suffix Modifier "of Archmage" (Tier: 1) — Caster, Damage }
++15(10-15)% increased Spell Damage
+{ Suffix Modifier "of the Shield" (Tier: 1) — Defences }
++18(15-20)% increased Energy Shield Recharge Rate
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.

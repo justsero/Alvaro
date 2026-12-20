@@ -1,0 +1,32 @@
+Item Class: Bows
+Rarity: Rare
+Dragon Arch
+Gemini Bow
+--------
+Quality: +20% (augmented)
+Physical Damage: 118-221 (augmented)
+Elemental Damage: 21-38 (augmented)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.10
+--------
+Requires: Level 78, 163 Dex
+--------
+Sockets: S S 
+--------
+Item Level: 82
+--------
+{ Implicit Modifier — Attack }
+Bow Attacks fire an additional Arrow (implicit)
+--------
+{ Prefix Modifier "Merciless" (Tier: 1) — Damage, Physical, Attack }
++172(155-179)% increased Physical Damage
+{ Prefix Modifier "Flaring" (Tier: 3) — Damage, Physical, Attack }
+Adds 19(16-21) to 35(32-37) Physical Damage
+{ Prefix Modifier "Static" (Tier: 6) — Damage, Elemental, Lightning, Attack }
+Adds 3(2-4) to 52(48-55) Lightning Damage
+{ Suffix Modifier "of Celebration" (Tier: 2) — Attack, Speed }
++18(17-19)% increased Attack Speed
+{ Suffix Modifier "of Precision" (Tier: 3) — Attack }
++252(201-300) to Accuracy Rating
+{ Suffix Modifier "of the Volley" (Tier: 1) — Attack }
++2 to Level of all Projectile Skills

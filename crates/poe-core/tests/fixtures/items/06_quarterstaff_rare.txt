@@ -1,0 +1,22 @@
+Item Class: Quarterstaves
+Rarity: Rare
+Kraken Pole
+Expert Long Quarterstaff
+--------
+Physical Damage: 72-148 (augmented)
+Cold Damage: 30-55 (augmented)
+Critical Hit Chance: 10.00%
+Attacks per Second: 1.40
+--------
+Requires: Level 67, 94 Dex, 39 Int
+--------
+Item Level: 76
+--------
+{ Prefix Modifier "Tempered" (Tier: 4) — Damage, Physical, Attack }
++89(85-99)% increased Physical Damage
+{ Prefix Modifier "Frozen" (Tier: 5) — Damage, Elemental, Cold, Attack }
+Adds 30(27-34) to 55(51-60) Cold Damage
+{ Suffix Modifier "of Destruction" (Tier: 2) — Damage, Critical }
++29(26-30)% increased Critical Damage Bonus
+{ Suffix Modifier "of the Leech" (Tier: 3) — Life, Physical, Attack }
+Leeches 7.5(7-7.9)% of Physical Damage as Life

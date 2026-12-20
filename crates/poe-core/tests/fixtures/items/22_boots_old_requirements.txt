@@ -1,0 +1,17 @@
+Item Class: Boots
+Rarity: Rare
+Gale Track
+Leatherplate Boots
+--------
+Armour: 120
+Evasion Rating: 110
+--------
+Requirements:
+Level: 45
+Str: 34 (unmet)
+Dex: 34
+--------
+Item Level: 60
+--------
+{ Prefix Modifier "Runner's" (Tier: 3) — Speed }
++25(25-25)% increased Movement Speed

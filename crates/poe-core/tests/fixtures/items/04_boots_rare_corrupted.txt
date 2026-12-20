@@ -1,0 +1,22 @@
+Item Class: Boots
+Rarity: Rare
+Storm Stride
+Expert Shrouded Boots
+--------
+Evasion Rating: 201 (augmented)
+Energy Shield: 70 (augmented)
+--------
+Requires: Level 70, 61 Dex, 61 Int
+--------
+Item Level: 79
+--------
++8% to Chaos Resistance (enchant)
+--------
+{ Prefix Modifier "Hellion's" (Tier: 2) — Speed }
+30(30-30)% increased Movement Speed
+{ Prefix Modifier "Robust" (Tier: 5) — Life }
++61(60-69) to maximum Life
+{ Suffix Modifier "of the Kaleidoscope" (Tier: 3) — Elemental, Fire, Cold, Lightning, Resistance }
++11(10-12)% to all Elemental Resistances
+--------
+Corrupted

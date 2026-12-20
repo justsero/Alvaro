@@ -1,0 +1,14 @@
+Item Class: Jewels
+Rarity: Magic
+Hale Time-Lost Ruby of Fury
+--------
+Requires: Level 60
+--------
+Item Level: 77
+--------
+{ Prefix Modifier "Hale" (Tier: 2) }
+Notable Passive Skills in Radius also grant +3(2-3)% increased maximum Life
+{ Suffix Modifier "of Fury" (Tier: 1) }
+Small Passive Skills in Radius also grant +4(3-5)% increased Attack Speed
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
